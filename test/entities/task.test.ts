@@ -2,7 +2,7 @@ import { describe, expect, test } from 'vitest';
 
 import { RecurrenceFrequency } from '@olegpolyakov/core/objects/recurrence';
 
-import Task from '@/entities/task.ts';
+import Task from '@/entities/task';
 
 describe('Task', () => {
     describe('constructor', () => {
