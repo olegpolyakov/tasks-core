@@ -12,7 +12,7 @@
         "lint": "eslint ./src",
         "test": "vitest run",
         "test:watch": "vitest",
-        "preversion": "npm update --workspaces=false",
+        "preversion": "npm update --workspaces=false && npm test",
         "postversion": "git push --follow-tags && rm -rf node_modules"
     },
     "dependencies": {
@@ -21,7 +21,7 @@
     "devDependencies": {
         "eslint": "^9.39.0",
         "typescript": "^5.9.0",
-        "vitest": "^4.0.0"
+        "vitest": "^4.1.0"
     },
     "repository": {
         "type": "git",
